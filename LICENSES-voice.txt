@@ -1,0 +1,30 @@
+Озвучка слов в игре «Экспедиция» (Dragon Dev)
+=====================================================
+
+Записи 35 английских слов сгенерированы синтезатором речи Piper (движок piper-tts)
+голосом en_US-kristin-medium (американский английский, женский голос).
+
+Модель: https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/kristin/medium
+Карточка модели: https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/kristin/medium/MODEL_CARD
+
+Текст карточки модели (проверено 12 декабря 2026):
+
+  # Model card for kristin (medium)
+  * Language: en_US(English, United States)
+  * Speakers: 1
+  * Quality: medium
+  * Samplerate: 22,050Hz
+  ## Dataset
+  * URL: https://librivox.org
+  * License: public domain
+  ## Training
+  See: https://brycebeattie.com/files/tts/
+  US English female voice. Single Speaker. Trained from scratch on medium quality settings for 2000 epochs.
+  I put together the dataset, which ended up with about 11.5 hours of recordings. All recordings came from LibriVox.org.
+
+Лицензия данных обучения: public domain (LibriVox, https://librivox.org).
+LibriVox публикует записи в общественном достоянии: https://librivox.org/pages/public-domain/
+Указание авторства не требуется.
+
+Движок Piper использовался только как инструмент для создания записей;
+сам движок и файл модели в игру и архив не входят — в игре только готовые MP3-записи.
